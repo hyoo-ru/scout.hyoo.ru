@@ -1,6 +1,6 @@
 {
   "name": "hyoo_scout",
-  "version": "0.0.20261226135601",
+  "version": "0.0.20261227140944",
   "exports": {
     "node": {
       "import": "./node.mjs",
